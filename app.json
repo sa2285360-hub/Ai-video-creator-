@@ -2,14 +2,11 @@
 {
   "expo": {
     "name": "AI Video Creator",
-    "slug": "ai-video-creator-zrmiyh5volbhirmxm6kra",
+    "slug": "ai-video-creator",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
       "backgroundColor": "#0B1020"
     },
     "ios": {
@@ -17,14 +14,7 @@
       "bundleIdentifier": "com.sa2285360.aivideocreator"
     },
     "android": {
-      "package": "com.sa2285360.aivideocreator",
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#0B1020"
-      }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+      "package": "com.sa2285360.aivideocreator"
     },
     "plugins": [
       "expo-font"
