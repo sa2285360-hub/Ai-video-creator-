@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "AI Video Creator",
@@ -27,6 +28,11 @@
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bbd0f948-ce10-4b6a-b58a-65a335ce4247"
+      }
+    }
   }
 }
