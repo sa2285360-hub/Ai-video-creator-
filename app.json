@@ -1,4 +1,3 @@
-
 {
   "expo": {
     "name": "AI Video Creator",
@@ -16,9 +15,7 @@
     "android": {
       "package": "com.sa2285360.aivideocreator"
     },
-    "plugins": [
-      "expo-font"
-    ],
+    "web": {},
     "extra": {
       "eas": {
         "projectId": "bbd0f948-ce10-4b6a-b58a-65a335ce4247"
